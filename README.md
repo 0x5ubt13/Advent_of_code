@@ -2,6 +2,27 @@
 
 Please be welcomed to my solutions for Advent of Code!!!
 
+## AoC 2026
+
+This year I'll attempt to solve all the puzzles of Advent of Code in Python, with no time constraints.
+
+### Table of completion
+
+|              Puzzle              |           Language            |     Completed      |      Specials      |
+|:--------------------------------:|:-----------------------------:|:------------------:|:------------------:|
+| [Day 1](./2026/day_01/day_01.md) | [Python](./2026/day_01/day_01.py) | :star2::star2: | Most and least common numbers |
+| [Day 2](./2026/day_02/day_02.md) | [Python](./2026/day_02/day_02.py) |  |  |
+| [Day 3](./2026/day_03/day_03.md) | [Python](./2026/day_03/day_03.py) |  |  |
+| [Day 4](./2026/day_04/day_04.md) | [Python](./2026/day_04/day_04.py) |  |  |
+| [Day 5](./2026/day_05/day_05.md) | [Python](./2026/day_05/day_05.py) |  |  |
+| [Day 6](./2026/day_06/day_06.md) | [Python](./2026/day_06/day_06.py) |  |  |
+| [Day 7](./2026/day_07/day_07.md) | [Python](./2026/day_07/day_07.py) |  |  |
+| [Day 8](./2026/day_08/day_08.md) | [Python](./2026/day_08/day_08.py) |  |  |
+| [Day 9](./2026/day_09/day_09.md) | [Python](./2026/day_09/day_09.py) |  |  |
+| [Day 10](./2026/day_10/day_10.md) | [Python](./2026/day_10/day_10.py) |  |  |
+| [Day 11](./2026/day_11/day_11.md) | [Python](./2026/day_11/day_11.py) |  |  |
+| [Day 12](./2026/day_12/day_12.md) | [Python](./2026/day_12/day_12.py) |  |  |
+
 ## AoC 2025
 
 This year I'll attempt to solve all the puzzles of Advent of Code in Go, with no time constraints.
